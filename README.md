@@ -63,16 +63,24 @@ Threads are created and killed dynamically to match the current game state, keep
 
 ## Running the Audio
 
-The sound effects play on a PC connected to the microcontroller over UART, not on the board itself. Run `Python_on_PC/sound.py` on a laptop connected to the Tiva LaunchPad, and change the `COM` port in the script if needed to match your machine.
+The sound effects play on a PC connected to the microcontroller over UART, not on the board itself. Run `assets/Python_on_PC/sound.py` on a laptop connected to the Tiva LaunchPad, and change the `COM` port in the script if needed to match your machine.
 
 ## Screenshots
 
-![Home screen screenshot](images/home.png)
+![Home screen screenshot](assets/images/home.png)
 
-![Start screen screenshot](images/start.png)
+![Start screen screenshot](assets/images/start.png)
 
-![Plays selection screenshot](images/plays.png)
+![Plays selection screenshot](assets/images/plays.png)
 
-![Gameplay screenshot](images/gameplay.png)
+![Gameplay screenshot](assets/images/gameplay.png)
 
 More details on the project writeup: https://apaezs.github.io/projects/1_project/
+
+## Repository Layout
+
+- `src/` — application source: `main.c`, `extra.c/.h` (field/game-object logic), `threads.c/.h` (G8RTOS threads), `uartstdio.c/.h`
+- `lib/` — `G8RTOS/` (the custom RTOS), `MultimodDrivers/` (peripheral drivers), `driverlib/` (TI TivaWare)
+- `assets/` — `bitmaps/` (sprite data compiled into the firmware), `images/` (README screenshots), `Python_on_PC/` (PC-side audio script + sound files)
+- `targetConfigs/`, `tm4c123gh6pm.cmd` — CCS target config and linker script (must stay at the project root; CCS looks for both by convention)
+- `.ccsproject`, `.cproject`, `.project`, `.settings/`, `.launches/` — Code Composer Studio project metadata
