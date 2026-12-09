@@ -1,0 +1,27 @@
+# TI Code Composer Studio build output (regenerated on every build)
+/Debug/
+/Release/
+*.obj
+*.d
+*.d_raw
+*.pp
+*.lst
+*.map
+*.out
+*.xml.rsp
+*_linkInfo.xml
+
+# CCS/Eclipse workspace metadata (machine-local, not part of the project)
+.metadata/
+
+# Python caches
+__pycache__/
+*.pyc
+
+# OS junk files
+.DS_Store
+Thumbs.db
+
+# Editor/backup files
+*.swp
+*~
